@@ -1,0 +1,17 @@
+# Local raw handoff / reference material (not for publication)
+macOS 配置 _ UniXNU.html
+macOS 配置 _ UniXNU_files/
+参考的Readme/
+doc/
+
+# Firmware images and archives
+*.tgz
+*.zip
+*.img
+
+# Logs
+*.log
+
+# OS junk files
+.DS_Store
+Thumbs.db
